@@ -37,7 +37,7 @@ app.use("/consulta", consultaRoutes);
 app.use("/api-docs", swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 app.listen(port, () => {
-  console.log(`Server is running at http://localhost:${port}`);
+  console.log(`rodando aqui: http://localhost:${port}`);
 });
 
 app.listen(port, () => {
