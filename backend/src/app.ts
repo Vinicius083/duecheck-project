@@ -4,6 +4,9 @@ import consultaRoutes from "./routes/consultaRoutes";
 import swaggerJsdoc from "swagger-jsdoc";
 import swaggerUi from "swagger-ui-express";
 
+const app = express();
+const port = 3000;
+
 const options = {
   definition: {
     openapi: "3.0.0",
@@ -26,8 +29,6 @@ const swaggerSpec = swaggerJsdoc(options);
 
 export { swaggerUi, swaggerSpec };
 
-const app = express();
-const port = 3000;
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
